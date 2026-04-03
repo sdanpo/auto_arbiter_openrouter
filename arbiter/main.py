@@ -9,6 +9,7 @@ import uvicorn
 from fastapi import FastAPI
 
 from arbiter.api.chat import router as chat_router
+from arbiter.api.messages import router as messages_router
 from arbiter.config import get_settings
 from arbiter.persistence.store import StateStore
 from arbiter.router.arbiter import Arbiter
@@ -75,6 +76,7 @@ def create_app() -> FastAPI:
 
     # Include routers
     app.include_router(chat_router)
+    app.include_router(messages_router)
 
     return app
 

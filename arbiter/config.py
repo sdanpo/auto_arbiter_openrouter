@@ -27,7 +27,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    anthropic_api_key: str = Field(default="")
+    anthropic_api_key: str = Field(default="")  # Not required — proxy uses Claude Code's auth
     openrouter_api_key: str = Field(default="")
 
     anthropic_model: str = Field(default=_yaml.get("anthropic_model", "claude-sonnet-4-6"))
