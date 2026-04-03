@@ -1,0 +1,8 @@
+anthropic_model: claude-sonnet-4-6
+openrouter_model: anthropic/claude-sonnet-4-6
+listen_host: 127.0.0.1
+listen_port: 8080
+proactive_threshold: 0.05
+recovery_hysteresis_seconds: 30
+state_file: ~/.auto_arbiter_state.json
+debug_log: false
